@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "zahra",
+      "email": "zahra@example.com",
+      "password": "zahra1234",
+      "role": "RESEARCHER",
+      "is_blocked": false,
+      "created_at": "2026-09-10"
+    },
+    {
+      "id": 2,
+      "username": "ostad",
+      "email": "ostad@example.com",
+      "password": "ostad1234",
+      "role": "RESEARCHER",
+      "is_blocked": false,
+      "created_at": "2026-10-02"
+    },
+    {
+      "id": 3,
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "admin1234",
+      "role": "ADMIN",
+      "is_blocked": false,
+      "created_at": "2026-08-01"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "هوش مصنوعی" },
+    { "id": 2, "name": "مهندسی نرم‌افزار" }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "owner_id": 1,
+      "category_id": 1,
+      "title": "Attention Is All You Need",
+      "authors": ["Vaswani", "Shazeer"],
+      "year": 2017,
+      "doi": "10.48550/arxiv.1706.03762",
+      "keywords": ["transformer"],
+      "link": "https://arxiv.org/abs/1706.03762",
+      "file_path": "",
+      "created_at": "2026-10-12"
+    },
+    {
+      "id": 2,
+      "owner_id": 2,
+      "category_id": 2,
+      "title": "No Silver Bullet",
+      "authors": ["Brooks"],
+      "year": 1987,
+      "doi": "",
+      "keywords": ["complexity"],
+      "link": "",
+      "file_path": "",
+      "created_at": "2026-11-03"
+    }
+  ],
+  "reading_entries": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "article_id": 1,
+      "status": "READING",
+      "started_at": "2026-10-13",
+      "finished_at": null
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "article_id": 2,
+      "status": "QUEUED",
+      "started_at": null,
+      "finished_at": null
+    },
+    {
+      "id": 3,
+      "user_id": 1,
+      "article_id": 2,
+      "status": "QUEUED",
+      "started_at": null,
+      "finished_at": null
+    }
+  ],
+  "shares": [
+    {
+      "id": 1,
+      "article_id": 2,
+      "recipient_id": 1,
+      "permission": "COMMENT",
+      "created_at": "2026-11-04"
+    }
+  ],
+  "summaries": [
+    {
+      "id": 1,
+      "article_id": 2,
+      "author_id": 2,
+      "content": "پیچیدگی ذاتی نرم‌افزار با ابزار حذف نمی‌شود.",
+      "updated_at": "2026-11-04"
+    }
+  ],
+  "summary_attachments": [],
+  "notes": [],
+  "comments": [
+    {
+      "id": 1,
+      "article_id": 2,
+      "author_id": 2,
+      "text": "بخش پیچیدگی ذاتی را با دقت بخوانید.",
+      "section_ref": "صفحهٔ ۲",
+      "created_at": "2026-11-05",
+      "edited_at": null
+    }
+  ],
+  "evaluations": []
+}
