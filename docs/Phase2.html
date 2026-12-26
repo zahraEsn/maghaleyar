@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <meta charset="utf-8" /><style>
+    body {
+      font-family: Vazirmatn, Tahoma;
+      line-height: 2;
+    }
+    table {
+      border-collapse: collapse;
+    }
+    td,
+    th {
+      border: 1px solid #555;
+      padding: 4px 8px;
+    }
+  </style>
+  <h1>مقاله‌یار، فاز دوم</h1>
+  <p>زهرا اثنی‌عشری</p>
+  <p>لینک مخزن Git: <b>https://github.com/zahraEsn/maghaleyar.git</b></p>
+  <table>
+    <tr>
+      <th>صفحه</th>
+      <th>FR</th>
+      <th>Use Case</th>
+      <th>نقش‌ها</th>
+    </tr>
+    <tr>
+      <td>ورود و ثبت‌نام /login /register</td>
+      <td>FR-01, 02</td>
+      <td>ثبت‌نام، ورود</td>
+      <td>مهمان</td>
+    </tr>
+    <tr>
+      <td>کتابخانه /articles</td>
+      <td>FR-09 تا 12</td>
+      <td>جست‌وجو و فیلتر</td>
+      <td>پژوهشگر</td>
+    </tr>
+    <tr>
+      <td>فهرست مطالعه /reading-list</td>
+      <td>FR-13, 14</td>
+      <td>مدیریت وضعیت مطالعه</td>
+      <td>پژوهشگر</td>
+    </tr>
+    <tr>
+      <td>اشتراک‌شده /shared</td>
+      <td>FR-20</td>
+      <td>مشاهدهٔ مقالات اشتراکی</td>
+      <td>گیرنده</td>
+    </tr>
+    <tr>
+      <td>فرم مقاله /articles/new و /edit</td>
+      <td>FR-04 تا 07</td>
+      <td>ثبت و ویرایش مقاله، بررسی DOI</td>
+      <td>صاحب</td>
+    </tr>
+    <tr>
+      <td>جزئیات /articles/:id</td>
+      <td>FR-08, 13, 15 تا 19, 21 تا 23, 25</td>
+      <td>خلاصه، ضمیمه، یادداشت، اشتراک، نظر</td>
+      <td>صاحب، گیرنده</td>
+    </tr>
+    <tr>
+      <td>کاربران /admin/users</td>
+      <td>FR-26</td>
+      <td>مدیریت کاربران</td>
+      <td>ادمین</td>
+    </tr>
+    <tr>
+      <td>دسته‌بندی‌ها /admin/categories</td>
+      <td>FR-27</td>
+      <td>مدیریت دسته‌ها</td>
+      <td>ادمین</td>
+    </tr>
+    <tr>
+      <td>گزارش‌ها /admin/reports</td>
+      <td>FR-28</td>
+      <td>مشاهدهٔ گزارش‌ها</td>
+      <td>ادمین</td>
+    </tr>
+  </table>
+  <h2>نیازمندی‌های بدون صفحه یا پیاده‌نشده</h2>
+  <ul>
+    <li>
+      FR-30 (پایگاه داده): مربوط به بک‌اند است؛ در این فاز از JSON و
+      localStorage استفاده شده.
+    </li>
+    <li>
+      FR-03 (نمایه)، FR-24 (ارزیابی) و FR-29 (حذف نظر توسط ادمین): اولویت
+      «مطلوب» دارند و هنوز پیاده نشده‌اند.
+    </li>
+  </ul>
+  <h2>اجرا</h2>
+  <p dir="ltr">npm install && npm run dev</p>
+  <p>
+    کاربران آزمایشی: zahra / zahra1234، ostad / ostad1234، admin / admin1234
+  </p>
+</html>
